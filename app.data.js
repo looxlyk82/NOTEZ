@@ -59,6 +59,18 @@ const ITEMS = [
     desc: "Twelve retro tags in mid-century cream, red and green — scalloped borders, snowy Whoville scenes and classic Grinchmas wishes.",
   },
   {
+    dir: "generated", file: "tags-funny-v2.jpg",
+    title: "Funny Gift Tags — Set 2",
+    cat: "tags", origin: "new", lang: "EN",
+    desc: "Nine new watercolor tags with a chubbier, cheerier green fellow — cozy puns, fairy lights and one very smug pair of sunglasses.",
+  },
+  {
+    dir: "generated", file: "tags-vintage-v2.jpg",
+    title: "Vintage Gift Tags — Set 2",
+    cat: "tags", origin: "new", lang: "EN",
+    desc: "Twelve more retro tags: scalloped borders, snowy villages, a sleigh over the rooftops and classic mid-century wishes.",
+  },
+  {
     dir: "uploads", file: "grinch-drawing-grids.jpg",
     title: "Drawing Grid Worksheets",
     cat: "coloring", origin: "original", lang: "EN",
@@ -87,6 +99,12 @@ const ITEMS = [
     title: "Nail Decals — Line & Color",
     cat: "decals", origin: "original", lang: "EN",
     desc: "Nail-sized ovals of faces, hands and Max — with a bonus Grinch-pattern sheet for wrapping paper or phone cases.",
+  },
+  {
+    dir: "generated", file: "nail-decals-v2.png",
+    title: "Nail Decals — Merry Grinchmas",
+    cat: "decals", origin: "new", lang: "EN",
+    desc: "A fresh decal grid: sketch rows on top, full-colour rows below — faces, Max, Cindy, baubles, snowflakes and the GRINCHMAS script.",
   },
   {
     dir: "uploads", file: "grinch-personality-infographic.jpg",
@@ -125,6 +143,12 @@ const ITEMS = [
     title: "Coloring Ovals — Set 2",
     cat: "coloring", origin: "new", lang: "EN",
     desc: "Nine new oval frames of retro cartoon line art: chimney escapes, tiptoeing, ice-skating and one very glossy heart.",
+  },
+  {
+    dir: "generated", file: "lineart-minimal-v2.png",
+    title: "Minimal Line Art — Set 2",
+    cat: "coloring", origin: "new", lang: "EN",
+    desc: "Six fresh single-weight outlines: the sly profile, the candy-cane paw, the chimney getaway feet and a heart growing three sizes.",
   },
   {
     dir: "generated", file: "infographic-heist-report.jpg",

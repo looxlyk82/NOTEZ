@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grinchmas Craft Studio — printable crafts, tags, decals &amp; posters</title>
+<meta name="description" content="Every printable from the Grinchmas craft trunk: felt molds, applique patterns, gift tags, coloring sheets, nail decals and vintage posters. Print, cut, and let Christmas come anyway.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎄</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..900;1,9..144,400..900&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="snow" id="snow" aria-hidden="true"></div>
+
+<header class="site-head">
+  <a class="brand" href="#top">✦ GRINCHMAS&nbsp;<em>Craft Studio</em></a>
+  <nav class="topnav" aria-label="Categories">
+    <a href="#sec-templates">Templates</a>
+    <a href="#sec-tags">Gift tags</a>
+    <a href="#sec-coloring">Coloring</a>
+    <a href="#sec-decals">Decals</a>
+    <a href="#sec-posters">Posters</a>
+  </nav>
+  <div class="head-actions">
+    <a class="pill ghost" href="https://grinchmadd.vercel.app/" target="_blank" rel="noopener">Puzzle pack ↗</a>
+    <button class="pill solid" id="printPackBtn" type="button">Print pack</button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <p class="kicker">CRAFT TEMPLATES <span class="sep">✦</span> GIFT TAGS <span class="sep">✦</span> COLORING <span class="sep">✦</span> DECALS <span class="sep">✦</span> POSTERS</p>
+    <h1>The whole <em>craft collection.</em></h1>
+    <p class="lede">Every sheet from the Grinchmas craft trunk — <strong>felt molds, applique patterns, tags to cut, pages to color, nail decals and vintage posters</strong>. Print at 100%, cut along the lines, and let Christmas come anyway.</p>
+    <div class="stat-chips" id="statChips"></div>
+  </section>
+
+  <div class="companion">
+    <p>Playing too? The <strong>Grinchmas Mega Pack</strong> has 22 puzzles across four volumes — word searches, sudoku, a crossword, bingo and more. <a href="https://grinchmadd.vercel.app/" target="_blank" rel="noopener">Open the puzzle pack ↗</a></p>
+  </div>
+
+  <div class="wrap" id="sections"></div>
+
+  <section class="howto wrap">
+    <h2>How to <em>print.</em></h2>
+    <div class="steps">
+      <div class="step"><b class="step-num">01</b>
+        <h3>Actual size</h3>
+        <p>Print at <strong>100% / Actual size</strong> on A4 or US Letter — never “fit to page”, or the pattern pieces shrink and nothing lines up.</p>
+      </div>
+      <div class="step"><b class="step-num">02</b>
+        <h3>Pick your paper</h3>
+        <p>Card stock for tags and masks, ordinary paper for templates you'll pin to felt, sticker or waterslide paper for the nail decals.</p>
+      </div>
+      <div class="step"><b class="step-num">03</b>
+        <h3>Cut &amp; assemble</h3>
+        <p>Follow the labels — colour and quantity are printed on every piece. The small reference picture shows how it all fits together.</p>
+      </div>
+      <div class="step"><b class="step-num">04</b>
+        <h3>Gift it</h3>
+        <p>Tie on a tag. Hand it over. Watch your recipient's heart grow three sizes — or at least pretend to.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p class="foot-line">Made for every Who down in Whoville, the tall and the small.</p>
+  <p class="foot-meta">
+    GRINCHMAS CRAFT STUDIO · COMPANION TO THE <a href="https://grinchmadd.vercel.app/" target="_blank" rel="noopener">MEGA PUZZLE PACK</a> · <a href="https://github.com/looxlyk82/NOTEZ" target="_blank" rel="noopener">SOURCE</a>
+  </p>
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Sheet preview" hidden>
+  <span class="lb-count" id="lbCount"></span>
+  <button class="lb-close" id="lbClose" type="button" aria-label="Close">✕</button>
+  <button class="lb-nav lb-prev" id="lbPrev" type="button" aria-label="Previous sheet">←</button>
+  <button class="lb-nav lb-next" id="lbNext" type="button" aria-label="Next sheet">→</button>
+  <figure class="lb-figure">
+    <img id="lbImg" alt="">
+    <figcaption class="lb-caption">
+      <h3 id="lbTitle"></h3>
+      <span id="lbBadges"></span>
+      <div class="lb-btns">
+        <a class="btn primary" id="lbDownload" download>Download</a>
+        <button class="btn outline" id="lbPrint" type="button">Print this</button>
+      </div>
+    </figcaption>
+  </figure>
+</div>
+
+<div class="print-root" id="printRoot" aria-hidden="true"></div>
+
+<script src="app.data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

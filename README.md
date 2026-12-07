@@ -11,13 +11,18 @@ nail decals and vintage-style posters.
 - `index.html` / `styles.css` / `app.js` / `app.data.js` — the static site (no build step, no dependencies)
 - `assets/uploads/` — the original sheets
 - `assets/generated/` — new sheets generated in the same styles
+- `grinchmas-craft-pack.pdf` — printable 32-page A4 bundle
+- `make_pdf.py` — PDF builder (requires Python, ReportLab and Pillow; run from the repository root)
 
 ## Features
 
 - Category sections (templates · gift tags · coloring · decals · posters) with NEW/ORIGINAL badges
 - Lightbox preview with keyboard navigation (←/→/Esc), per-sheet download & print
 - "Print pack" mode — one sheet per A4 page
+- Downloadable PDF — cover, contents and 30 sheets, fitted to A4 pages
 - Live on GitHub Pages-style static hosting / Vercel
+
+To rebuild the PDF after updating the gallery, install `reportlab` and `Pillow` in a Python environment and run `python make_pdf.py`. The builder expects 30 items and must be updated when the collection grows.
 
 ## Run locally
 

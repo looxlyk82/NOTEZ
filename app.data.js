@@ -77,6 +77,12 @@ const ITEMS = [
     desc: "Eight tent cards for the Christmas table: pudding, cocoa, mistletoe — and one dog wearing his best antler.",
   },
   {
+    dir: "generated", file: "tags-advent.png",
+    title: "Christmas Countdown",
+    cat: "tags", origin: "new", lang: "EN",
+    desc: "A watercolor advent sheet: twenty-four numbered tags from 1 to 24 — one to snip open every December morning.",
+  },
+  {
     dir: "uploads", file: "grinch-drawing-grids.jpg",
     title: "Drawing Grid Worksheets",
     cat: "coloring", origin: "original", lang: "EN",
@@ -175,6 +181,24 @@ const ITEMS = [
     desc: "Six fresh single-weight outlines: the sly profile, the candy-cane paw, the chimney getaway feet and a heart growing three sizes.",
   },
   {
+    dir: "generated", file: "color-by-number.png",
+    title: "Color by Number",
+    cat: "coloring", origin: "new", lang: "EN",
+    desc: "Two numbered drawings — a heart in furry arms and Max with his gift — plus an eight-swatch legend for steady hands.",
+  },
+  {
+    dir: "generated", file: "how-to-draw.png",
+    title: "Learn to Draw — 6 Steps",
+    cat: "coloring", origin: "new", lang: "EN",
+    desc: "From two circles to a full-colour sly smile: a six-panel drawing lesson with light guide lines at every stage.",
+  },
+  {
+    dir: "generated", file: "coloring-scene.png",
+    title: "Whoville Coloring Scene",
+    cat: "coloring", origin: "new", lang: "EN",
+    desc: "A whole village to colour: crooked rooftops, a giant tree, lamppost garlands — and a gift delivery in progress.",
+  },
+  {
     dir: "generated", file: "infographic-heist-report.jpg",
     title: "Heist Report",
     cat: "posters", origin: "new", lang: "EN",
@@ -185,5 +209,11 @@ const ITEMS = [
     title: "Grow Your Heart Chart",
     cat: "posters", origin: "new", lang: "EN",
     desc: "A December kindness chart in three heart sizes — seven blank days per heart to fill with stickers before Christmas comes.",
+  },
+  {
+    dir: "generated", file: "poster-recipe-card.jpg",
+    title: "Christmas Pudding Recipe",
+    cat: "posters", origin: "new", lang: "EN",
+    desc: "A vintage recipe card for the Who-feast pudding — ingredients, five steps and one green taste-tester eyeing the holly.",
   },
 ];

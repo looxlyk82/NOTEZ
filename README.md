@@ -11,6 +11,8 @@ nail decals and vintage-style posters.
 - `index.html` / `styles.css` / `app.js` / `app.data.js` — the static site (no build step, no dependencies)
 - `assets/uploads/` — the original sheets
 - `assets/generated/` — new sheets generated in the same styles
+- `assets/english/` — English-labelled versions of the nine craft sheets; original artwork remains in the upload and generated folders
+- `scripts/translate_crafts.py` — recreates English labels from the originals (requires Pillow, NumPy, OpenCV and DejaVu Sans fonts)
 - `grinchmas-craft-pack.pdf` — printable 32-page A4 bundle
 - `make_pdf.py` — PDF builder (requires Python, ReportLab and Pillow; run from the repository root)
 

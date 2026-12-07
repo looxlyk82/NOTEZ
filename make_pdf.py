@@ -50,7 +50,7 @@ src_text = open("app.data.js", encoding="utf-8").read()
 block = src_text.split("const ITEMS", 1)[1]
 items = []
 for m in re.finditer(
-    r'dir:\s*"(uploads|generated)",\s*file:\s*"([^"]+)",\s*'
+    r'dir:\s*"(uploads|generated|english)",\s*file:\s*"([^"]+)",\s*'
     r'title:\s*"([^"]+)",\s*cat:\s*"(\w+)",\s*origin:\s*"(\w+)"',
     block,
 ):
@@ -96,7 +96,7 @@ c.setFillColor(MUTED); c.setFont(EN, 15)
 c.drawCentredString(cx, H - 236, "Thirty sheets to print, cut, colour and gift —")
 c.drawCentredString(cx, H - 256, "with a little help from the mean one himself.")
 
-thumbs = ["assets/generated/molde-feltro-max.png",
+thumbs = ["assets/english/felt-max.png",
           "assets/uploads/grinch-funny-gift-tags.jpg",
           "assets/generated/coloring-scene.png"]
 tw, th, gap = 150, 172, 16

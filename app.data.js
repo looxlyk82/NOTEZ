@@ -71,6 +71,12 @@ const ITEMS = [
     desc: "Twelve more retro tags: scalloped borders, snowy villages, a sleigh over the rooftops and classic mid-century wishes.",
   },
   {
+    dir: "generated", file: "tags-place-cards.png",
+    title: "Who-feast Place Cards",
+    cat: "tags", origin: "new", lang: "EN",
+    desc: "Eight tent cards for the Christmas table: pudding, cocoa, mistletoe — and one dog wearing his best antler.",
+  },
+  {
     dir: "uploads", file: "grinch-drawing-grids.jpg",
     title: "Drawing Grid Worksheets",
     cat: "coloring", origin: "original", lang: "EN",
@@ -139,6 +145,24 @@ const ITEMS = [
     desc: "Two party masks to cut, color and tie on: the green fellow himself and the dog with the single antler.",
   },
   {
+    dir: "generated", file: "molde-feltro-arvore.png",
+    title: "Molde de Feltro — Árvore de Natal",
+    cat: "templates", origin: "new", lang: "PT",
+    desc: "A tree of your own: three layers, trunk, star, baubles and garland — every piece labeled with colour and quantity.",
+  },
+  {
+    dir: "generated", file: "patron-aplique-perrito.png",
+    title: "Patrón de Aplique — Perrito Navideño",
+    cat: "templates", origin: "new", lang: "ES",
+    desc: "The one-antlered puppy gets his own pattern: thirteen labeled pieces from cuerno to campana, reference assembled on the left.",
+  },
+  {
+    dir: "generated", file: "cartao-dobravel.png",
+    title: "Cartão Dobrável — Merry Grinchmas",
+    cat: "templates", origin: "new", lang: "PT",
+    desc: "A fold-in-the-middle card: colour the cover, sign the message inside, glue the tab and gift it.",
+  },
+  {
     dir: "generated", file: "coloring-ovals-v2.png",
     title: "Coloring Ovals — Set 2",
     cat: "coloring", origin: "new", lang: "EN",
@@ -155,5 +179,11 @@ const ITEMS = [
     title: "Heist Report",
     cat: "posters", origin: "new", lang: "EN",
     desc: "A sequel infographic in the same vintage storybook style: the target, the disguise, the getaway, the turning point — and the takeaway.",
+  },
+  {
+    dir: "generated", file: "poster-kindness-chart.jpg",
+    title: "Grow Your Heart Chart",
+    cat: "posters", origin: "new", lang: "EN",
+    desc: "A December kindness chart in three heart sizes — seven blank days per heart to fill with stickers before Christmas comes.",
   },
 ];
